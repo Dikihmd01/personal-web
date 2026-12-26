@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --surface-hover: #f2f2f4;
+  --ink: #111113;
+  --ink-secondary: #52525b;
+  --ink-muted: #71717a;
+  --border: #e4e4e7;
+  --border-subtle: #ececef;
+  --accent-dot: #10b981;
+  --btn-bg: #111113;
+  --btn-ink: #fafafa;
+  --btn-bg-hover: #27272a;
+}
+
+.dark {
+  --bg: #0a0a0b;
+  --surface: #111113;
+  --surface-hover: #161619;
+  --ink: #f4f4f5;
+  --ink-secondary: #a1a1aa;
+  --ink-muted: #71717a;
+  --border: #27272a;
+  --border-subtle: #1c1c20;
+  --accent-dot: #34d399;
+  --btn-bg: #f4f4f5;
+  --btn-ink: #0a0a0b;
+  --btn-bg-hover: #e4e4e7;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background-color: var(--ink);
+    color: var(--bg);
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-link {
+  color: var(--ink-secondary);
+  transition: color 150ms ease;
+}
+
+.nav-link:hover {
+  color: var(--ink);
+}
+
+.btn-primary {
+  background-color: var(--btn-bg);
+  color: var(--btn-ink);
+  transition: background-color 150ms ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-bg-hover);
+}
+
+.btn-surface {
+  background-color: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.btn-surface:hover {
+  background-color: var(--surface-hover);
+  border-color: var(--ink-muted);
+}
+
+.row-interactive {
+  transition: background-color 150ms ease;
+}
+
+.row-interactive:hover {
+  background-color: var(--surface-hover);
+}
